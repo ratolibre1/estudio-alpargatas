@@ -59,6 +59,9 @@ pitchEn: >-
   of the same type: up to six neighbors, in a hexagon.
 credits: Piramisú · Arturo Vial · Rodrigo Morales / Loica Estudio
 creditsEn: Piramisú · Arturo Vial · Rodrigo Morales / Loica Estudio
+manualUrl: https://drive.google.com/file/d/1xJPIxRy7E0-qIrsQ6Z2_7sE4zwiFuB8x/view?usp=drive_link
+manualUrlEn: https://drive.google.com/file/d/1y1xMDdetObuuZEEs0aeKarzOga6nelss/view?usp=drive_link
+manualUpdated: '2026-12-03'
 cocreator: Rodrigo Morales
 cocreatorUrl: https://www.instagram.com/loicaestudio/
 howTo:

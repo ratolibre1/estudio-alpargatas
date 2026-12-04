@@ -73,6 +73,9 @@ pitchEn: >-
   playtests showed that the cherry on top was adding the Lifebuoy token.
 credits: Mantas a Raya · Arturo Vial y Estefanía Lynch · Playtest V0.4
 creditsEn: Mantas a Raya · Arturo Vial and Estefanía Lynch · Playtest V0.4
+manualUrl: https://drive.google.com/file/d/1KhNfNo9shY5Ax5Q9NZ2qf0ahOBM6YUV2/view?usp=drive_link
+manualUrlEn: https://drive.google.com/file/d/1Ew1g-q516WTZG1yfof03NgOPUjHQVKyL/view?usp=drive_link
+manualUpdated: '2026-11-18'
 cocreator: Estefi Lynch
 cocreatorUrl: /estudio#studio-estefi
 howTo:

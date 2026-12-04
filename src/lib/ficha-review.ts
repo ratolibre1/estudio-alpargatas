@@ -34,7 +34,7 @@ export const REVIEW_COLUMNS: ReviewColumn[] = [
 ];
 
 /** Manuales en es y en ya cargados. Los imprimibles siguen aparte. */
-const MANUALS_OK = new Set(['canes']);
+const MANUALS_OK = new Set(['canes', 'carcinogenial', 'mantas', 'ninive', 'piramisu']);
 const FACTS_OK = new Set(['ninive', 'letrados', 'canes', 'mantas', 'piramisu', 'carcinogenial']);
 
 /** Mesa y detalle ya montados. El (c) del nombre marca arte conceptual, no un hueco pendiente. */
