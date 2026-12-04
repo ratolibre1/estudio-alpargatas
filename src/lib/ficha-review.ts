@@ -38,7 +38,7 @@ const MANUALS_OK = new Set(['canes', 'carcinogenial', 'mantas', 'ninive', 'piram
 const FACTS_OK = new Set(['ninive', 'letrados', 'canes', 'mantas', 'piramisu', 'carcinogenial']);
 
 /** Mesa y detalle ya montados. El (c) del nombre marca arte conceptual, no un hueco pendiente. */
-const COMPONENT_IMAGES_OK = new Set(['ninive', 'letrados', 'carcinogenial', 'canes', 'mantas', 'oxido']);
+const COMPONENT_IMAGES_OK = new Set(['ninive', 'letrados', 'carcinogenial', 'canes', 'mantas', 'oxido', 'piramisu']);
 
 const STATE_RANK: Record<string, number> = {
   publicado: 0,

@@ -49,6 +49,7 @@ Fieltros ya usados:
 | Nínive | burdeo `radial-gradient(ellipse at 50% 42%, #8a2e3c 0%, #641c28 54%, #3e1018 100%)` |
 | Letrados | pizarra `radial-gradient(ellipse at 50% 42%, #3d86b0 0%, #226080 54%, #14384c 100%)` |
 | Óxido | violeta `radial-gradient(ellipse at 50% 42%, #7c4096 0%, #522470 54%, #2a103a 100%)` |
+| Piramisú | menta `radial-gradient(ellipse at 50% 42%, #3f8f80 0%, #2a6b5f 54%, #18453d 100%)` |
 
 En Mantas no hay plato celeste plano detrás de la grilla. La separación entre losetas es 4px.
 
@@ -97,6 +98,14 @@ Misma gramática y mismo fieltro que Canes: cuatro jugadores, mazo, descarte en 
 | Carcinogenial | `carcinogenial-mesa-montaje.webp?v=5` | cartas `?v=3`, acción, inyección, ayuda |
 | Óxido | `oxido-mesa-montaje.webp?v=7` | tablero `?v=3`, pedidos, iniciales, mejoradas, dinero, marcadores `?v=2`, bolsas `?v=2` |
 
+| Piramisú | `piramisu-mesa-montaje.webp` | ingredientes, recetas, menta (sola, `?v=2`), fichas |
+
 Evoluciona tiene conteos en el overlay (97 / 4 / 4 / 2) y todavía no tiene montaje.
 
 Óxido salió de PNG ya recortados (`~/Downloads/oxido-componentes-sin-fondo-1600x900`). La mesa usa el tablero ancho: los huecos de pedido y los rombos calzan con la pieza. Pedidos I y II ocupan el hueco, el mercado va a medias y la columna de reserva oculta muestra los reversos con pátina. Marcador de período en el 2 y el de vuelta en el 3. Alrededor van tres bolsas surtidas, cada una con carta o fichas sueltas, como zona de jugador. El detalle de las bolsas muestra las cuatro, dos vacías y dos con fichas. El resto de los detalles va sobre el mismo violeta, sin riel.
+
+## Piramisú
+
+Arte de `~/Downloads/Web - Sin sangrado` (cartas 1778×1270 a 508 dpi, fichas al mismo dpi: se escalan con el mismo factor que las cartas para respetar los 40 mm). Las cartas llegan con esquinas rectas: máscara de alpha con radio de 5 mm (100 px a tamaño original).
+
+La mesa es una partida con la receta 17 (M14: 5 niveles, 3 en mano, reserva ×3, menta, 9 círculos mixtos). Base de 5 completa, segundo piso con 3 de 4 y una carta en el tercero; ningún vecino repite ingrediente y las uniones horizontales son mixtas. La base ya pagó 1 café (dos cafés en la fila), por eso la reserva tiene 2 cafés y 3 de lo demás. Tres manos de 3 reversos, mazo de 6, receta y menta boca arriba en la esquina. El espacio vacío sobre la pirámide es donde crece.

@@ -89,22 +89,38 @@ howTo:
     bodyEn: >-
       If a player cannot place, everyone falls. With tokens, you also lose if a row closes and there
       is not enough to pay the majority.
-componentsPhoto: /assets/piramisu-maqueta.webp
-componentsPhotoAlt: 'Maqueta digital de Piramisú: pirámide de cinco pisos sobre la mesa'
-componentsPhotoAltEn: 'Digital mockup of Piramisú: a five-tier pyramid on the table'
+componentsPhoto: /assets/piramisu-mesa-montaje.webp
+componentsPhotoAlt: 'Partida de Piramisú sobre paño menta: la pirámide con la base completa y el segundo piso a medias, la receta y la menta, la reserva de fichas, el mazo y tres manos.'
+componentsPhotoAltEn: 'Piramisú game on mint felt: the pyramid with a full base and the second tier half built, the recipe and mint card, the token reserve, the deck, and three hands.'
 components:
   - qty: '24'
     name: Cartas de Ingrediente
     nameEn: Ingredient Cards
     icon: deck-cards
+    image: /assets/piramisu-comp-ingredientes.webp
+    imageAlt: 'Cartas de ingrediente de Piramisú sobre paño menta: café, savoiardi, chocolate y crema, con estrellas y lunas a los lados, y el mazo boca abajo.'
+    imageAltEn: 'Piramisú ingredient cards on mint felt: coffee, savoiardi, chocolate, and cream, with stars and moons on the sides, and the face-down deck.'
+  - qty: '27'
+    name: Cartas de Receta
+    nameEn: Recipe Cards
+    icon: deck-cards
+    image: /assets/piramisu-comp-recetas.webp
+    imageAlt: 'Cartas de receta de Piramisú sobre paño menta: niveles, cartas en mano, reserva de fichas, círculos y menta, y el reverso numerado.'
+    imageAltEn: 'Piramisú recipe cards on mint felt: tiers, hand size, token reserve, circles, and mint, plus the numbered back.'
   - qty: '1'
     name: Carta de Menta
     nameEn: Mint Card
     icon: hand-cards
+    image: /assets/piramisu-comp-menta.webp?v=2
+    imageAlt: La carta de menta de Piramisú, sola sobre paño menta.
+    imageAltEn: The Piramisú mint card, alone on mint felt.
   - qty: '12'
     name: Fichas de Ingrediente
     nameEn: Ingredient Tokens
     icon: tokens-stack
+    image: /assets/piramisu-comp-fichas.webp
+    imageAlt: 'Las doce fichas de ingrediente de Piramisú sobre paño menta: tres de café, savoiardi, chocolate y crema.'
+    imageAltEn: 'The twelve Piramisú ingredient tokens on mint felt: three each of coffee, savoiardi, chocolate, and cream.'
 fotos:
   - src: /assets/piramisu-maqueta.webp
     alt: 'Maqueta digital de Piramisú: pirámide de cinco pisos sobre la mesa'
