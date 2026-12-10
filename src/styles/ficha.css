@@ -408,6 +408,18 @@ body.ficha-page[data-on-primary="tinta"] {
   line-height: 1.6;
 }
 
+.ficha-copy-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+
+.ficha-copy-link:hover,
+.ficha-copy-link:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
 /* —— Secciones —— */
 .ficha-section {
   padding: clamp(1.15rem, 2.5vw, 1.75rem) 0;

@@ -2,6 +2,7 @@
 import GameGallery from './GameGallery.astro';
 import GameComponents from './GameComponents.astro';
 import FichaCopy from './FichaCopy.astro';
+import { fichaCopyPlain } from '../lib/ficha-copy';
 import { loremFlag } from '../lib/ficha-lorem';
 import { ficha as copy } from '../i18n/fichas/ficha';
 import { bggHref } from '../lib/games';
@@ -208,7 +209,7 @@ const showInspiration = Boolean(g.inspirationTitle && g.inspiration);
   )}
 
   {showInspiration && (
-    <section class="ficha-inspiration" aria-label={g.inspirationTitle}>
+    <section class="ficha-inspiration" aria-label={fichaCopyPlain(g.inspirationTitle)}>
       <div class="ficha-shell ficha-inspiration-inner">
         <FichaCopy as="h2" flag={loremFlag(locale, g.keyword, 'inspirationTitle')} text={g.inspirationTitle} />
         <FichaCopy as="p" class="ficha-inspiration-body" flag={loremFlag(locale, g.keyword, 'inspirationBody')} text={g.inspiration} />

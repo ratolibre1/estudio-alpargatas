@@ -49,14 +49,20 @@ conceptos:
   - cooperativo, adyacencia hexagonal, ningún ingrediente toca al mismo
 players: 2–4
 duration: 10–20 min
-pitchTitle: Un zigurat de mascarpone.
-pitchTitleEn: A ziggurat of mascarpone.
+pitchTitle: >-
+  Un meme de Instagram me reveló el nombre de Piramisú. Después de [Nínive](/juegos/ninive), hacer otro juego con una
+  pirámide de cartas me fue muy fácil.
+pitchTitleEn: >-
+  An Instagram meme revealed the name Piramisú to me. After [Nínive](/en/juegos/ninive), making another game with a
+  pyramid of cards came very easily.
 pitch: >-
-  Cooperativo. Entre todos levantan una pirámide de ingredientes. La carta que pones no puede tocar
-  a otra del mismo tipo: hasta seis vecinos, en hexágono.
+  Rodrigo se enamoró de la idea y le dimos forma ideando elementos adicionales: las fichas de
+  ingrediente y los círculos por unir (que originalmente eran caritas). Juntos diseñamos algunas
+  misiones y lo presentamos a Llévalo a la Mesa, de Fractal.
 pitchEn: >-
-  Cooperative. Together you raise a pyramid of ingredients. The card you play cannot touch another
-  of the same type: up to six neighbors, in a hexagon.
+  Rodrigo fell in love with the idea, and we shaped it by coming up with extra elements: the
+  ingredient tokens and the circles to join (which were originally little faces). Together we
+  designed some missions and presented it to Llévalo a la Mesa, by Fractal.
 credits: Piramisú · Arturo Vial · Rodrigo Morales / Loica Estudio
 creditsEn: Piramisú · Arturo Vial · Rodrigo Morales / Loica Estudio
 manualUrl: https://drive.google.com/file/d/1xJPIxRy7E0-qIrsQ6Z2_7sE4zwiFuB8x/view?usp=drive_link
@@ -65,30 +71,45 @@ manualUpdated: '2026-12-03'
 cocreator: Rodrigo Morales
 cocreatorUrl: https://www.instagram.com/loicaestudio/
 howTo:
-  - title: Adyacencia
+  - title: Juega una carta
     body: >-
-      La carta no puede compartir ingrediente con ninguno de sus vecinos. El patrón es hexagonal:
-      hasta seis lados, también las diagonales.
-    titleEn: Adjacency
+      En tu turno colocas una carta de tu mano, robas otra y pasas. La pirámide crece por los
+      extremos de la base o hacia arriba, sobre dos cartas contiguas. La carta nueva no puede
+      repetir el ingrediente de ninguna vecina: ni de las de los lados ni de las que la sostienen.
+    titleEn: Play a card
+    image: /assets/piramisu-paso-carta.webp?v=1
+    imageAlt: 'Una mano deja una carta de café sobre chocolate y crema; abajo, una base de savoiardi, café, chocolate y crema, y el mazo boca abajo.'
+    imageAltEn: 'A hand places a coffee card on chocolate and cream; below, a base of savoiardi, coffee, chocolate, and cream, and the face-down deck.'
     bodyEn: >-
-      The card cannot share an ingredient with any of its neighbors. The pattern is hexagonal: up to
-      six sides, diagonals included.
-  - title: Soporte
+      On your turn, place a card from your hand, draw another, and pass. The pyramid grows from
+      either end of the base or upward, onto two adjacent cards. The new card cannot repeat any
+      neighbor's ingredient: not the ones beside it, nor the ones holding it up.
+  - title: Completen la pirámide
     body: >-
-      En un piso nuevo hacen falta dos cartas juntas abajo. No hace falta que el nivel inferior esté
-      lleno.
-    titleEn: Support
+      La pirámide básica tiene cinco pisos: quince cartas. Pueden subir sin terminar el piso de
+      abajo y hablar de sus manos sin mostrarlas. Si alguien no puede colocar en su turno, pierden
+      todos.
+    titleEn: Finish the pyramid
+    image: /assets/piramisu-paso-piramide.webp?v=1
+    imageAlt: Una mano corona con café una pirámide de quince cartas en cinco pisos, sin dos ingredientes iguales tocándose.
+    imageAltEn: A hand crowns a fifteen-card, five-tier pyramid with coffee, with no two matching ingredients touching.
     bodyEn: >-
-      On a new floor you need two cards sitting together below. The lower level does not have to be
-      full.
-  - title: Derrota
+      The basic pyramid has five tiers: fifteen cards. You can build upward before finishing the
+      tier below, and talk about your hands without showing them. If anyone cannot place a card on
+      their turn, everyone loses.
+  - title: Prueben recetas más difíciles
     body: >-
-      Si un jugador no puede colocar, caen todos. Con tokens, también pierden si una fila se cierra
-      y no alcanza para pagar la mayoría.
-    titleEn: Defeat
+      Cada receta fija la altura, cinco o seis pisos, y cuántas cartas tiene cada uno en la mano.
+      Las más difíciles suman condiciones: fichas que se pagan al cerrar cada piso, un mínimo de
+      pares de estrellas o lunas entre vecinas, o coronar la pirámide con menta.
+    titleEn: Try harder recipes
+    image: /assets/piramisu-paso-recetas.webp?v=1
+    imageAlt: Tres cartas de receta en abanico, la carta de menta y las doce fichas de ingrediente sueltas sobre la mesa.
+    imageAltEn: Three recipe cards fanned out, the mint card, and the twelve ingredient tokens scattered on the table.
     bodyEn: >-
-      If a player cannot place, everyone falls. With tokens, you also lose if a row closes and there
-      is not enough to pay the majority.
+      Each recipe sets the height, five or six tiers, and how many cards each player holds. The
+      harder ones add conditions: tokens paid each time a tier closes, a minimum of star or moon
+      pairs between neighbors, or crowning the pyramid with mint.
 componentsPhoto: /assets/piramisu-mesa-montaje.webp
 componentsPhotoAlt: 'Partida de Piramisú sobre paño menta: la pirámide con la base completa y el segundo piso a medias, la receta y la menta, la reserva de fichas, el mazo y tres manos.'
 componentsPhotoAltEn: 'Piramisú game on mint felt: the pyramid with a full base and the second tier half built, the recipe and mint card, the token reserve, the deck, and three hands.'
@@ -122,14 +143,9 @@ components:
     imageAlt: 'Las doce fichas de ingrediente de Piramisú sobre paño menta: tres de café, savoiardi, chocolate y crema.'
     imageAltEn: 'The twelve Piramisú ingredient tokens on mint felt: three each of coffee, savoiardi, chocolate, and cream.'
 fotos:
-  - src: /assets/piramisu-maqueta.webp
-    alt: 'Maqueta digital de Piramisú: pirámide de cinco pisos sobre la mesa'
-    altEn: 'Digital mockup of Piramisú: a five-tier pyramid on the table'
-    caption: Maqueta digital · cinco pisos, quince cartas.
-    captionEn: Digital mockup · five tiers, fifteen cards.
   - src: /assets/piramisu-ronda.webp
     alt: Pirámide de cinco pisos al cierre de una ronda de Piramisú
     altEn: Five-tier pyramid at the close of a Piramisú round
-    caption: Proto en mesa · cinco pisos, quince cartas.
-    captionEn: Table proto · five tiers, fifteen cards.
+    caption: Esta es una de las pocas fotos de este prototipo en físico, siendo testeado.
+    captionEn: This is one of the few photos of this prototype in physical form, being playtested.
 ---
