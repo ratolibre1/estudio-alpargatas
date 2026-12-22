@@ -65,9 +65,9 @@ pitchEn: >-
   designed some missions and presented it to Llévalo a la Mesa, by Fractal.
 credits: Piramisú · Arturo Vial · Rodrigo Morales / Loica Estudio
 creditsEn: Piramisú · Arturo Vial · Rodrigo Morales / Loica Estudio
-manualUrl: https://drive.google.com/file/d/1xJPIxRy7E0-qIrsQ6Z2_7sE4zwiFuB8x/view?usp=drive_link
-manualUrlEn: https://drive.google.com/file/d/1y1xMDdetObuuZEEs0aeKarzOga6nelss/view?usp=drive_link
-manualUpdated: '2026-12-03'
+manualUrl: https://drive.google.com/file/d/17oJnT6DjtxYI4XRKaQi4BYPOFdm_DYMl/view?usp=drivesdk
+manualUrlEn: https://drive.google.com/file/d/1TudpfRKqJ182hwmjrw29dYMLdTm0KLdw/view?usp=drivesdk
+manualUpdated: '2026-12-20'
 cocreator: Rodrigo Morales
 cocreatorUrl: https://www.instagram.com/loicaestudio/
 howTo:
