@@ -84,9 +84,9 @@ pitchEn: >-
   likely located in Nineveh than in Babylon. The name of the game is a tribute to that idea.
 credits: Diseño · Estudio Alpargatas · Editorial Ludoísmo
 creditsEn: Design · Estudio Alpargatas · Published by Ludoísmo
-manualUrl: https://drive.google.com/file/d/1lGz3nuJC94bCYNizWCuISQ09YNFti069/view?usp=drive_link
-manualUrlEn: https://drive.google.com/file/d/1QJ31wJRmfASY_sNtgq26uQ4A-7Xz9x53/view?usp=drive_link
-manualUpdated: '2026-12-04'
+manualUrl: https://drive.google.com/file/d/1kNclCSm0soZpb4XnEqOvpAg4iufmntIM/view?usp=drivesdk
+manualUrlEn: https://drive.google.com/file/d/1MLZKwS1EHAJqte0HufKvxbAVd75hsjOy/view?usp=drivesdk
+manualUpdated: '2026-12-20'
 publisherLabel: Ludoísmo
 publisherLabelEn: Ludoísmo
 publisherUrl: https://ludoismo.cl/

@@ -81,9 +81,9 @@ pitch: ¿La cura contra el cáncer? Convertirse en cangrejo.
 pitchEn: The cure for cancer? Becoming a crab.
 credits: Carcinogenial · Estudio Alpargatas
 creditsEn: Carcinogenial · Estudio Alpargatas
-manualUrl: https://drive.google.com/file/d/1acGFv-ySwp8DKc60DaIYmWRL1gTmlMM5/view?usp=drive_link
-manualUrlEn: https://drive.google.com/file/d/1CSdSDqyT08cmFFoPDuAEAVdg_v5-ZU_w/view?usp=drive_link
-manualUpdated: '2026-11-18'
+manualUrl: https://drive.google.com/file/d/1dfwQXALY2V7OOMKhtFD2TAf_XxFZW7xS/view?usp=drivesdk
+manualUrlEn: https://drive.google.com/file/d/1aTRCzH09FcIcaPBzuwUBuKNiEV3Nmqgi/view?usp=drivesdk
+manualUpdated: '2026-12-21'
 howTo:
   - title: Robo
     body: >-

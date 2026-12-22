@@ -72,9 +72,9 @@ nextPlaytests: >-
 nextPlaytestsEn: Placeholder. This is where the next playtests go. Another sample test, to fill the second card.
 credits: El Gran Festival de Canes · Arturo Vial · Proto V0.2
 creditsEn: El Gran Festival de Canes · Arturo Vial · Proto V0.2
-manualUrl: https://drive.google.com/file/d/1pJKg26TH7iGcq4WzZQPlKOrk97F0e9_v/view?usp=drive_link
-manualUrlEn: https://drive.google.com/file/d/1Elbdta_J2vsyP83jTQQ9smq7l3jlwDN3/view?usp=drive_link
-manualUpdated: '2026-12-03'
+manualUrl: https://drive.google.com/file/d/177JnKNoKHHh9ri4GKeJVVDWl9uzCOOWR/view?usp=drivesdk
+manualUrlEn: https://drive.google.com/file/d/1GsSjCEHFocVdzMibuIWB89zaPqJmZzWd/view?usp=drivesdk
+manualUpdated: '2026-12-19'
 howTo:
   - title: Fase de robo
     body: >-
