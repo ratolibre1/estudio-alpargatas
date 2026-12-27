@@ -46,6 +46,12 @@ awards:
     titleEn: Jury 2nd place · 54-Card Game Design Contest 2024
     image: /assets/54-card-contest-logo.webp
     href: https://boardgamegeek.com/thread/3327975/2024-54-card-game-design-contest
+  - title: Nínive con Arturo Vial · Bitácora del diseño lúdico
+    titleEn: Nínive with Arturo Vial · Bitácora del diseño lúdico
+    image: /assets/bitacora-diseno-ludico-ninive.webp
+    href: https://open.spotify.com/episode/2oTLwK64YKtDGH9YeLNaJ0
+    linkLabel: Escucha el podcast
+    linkLabelEn: Listen to the podcast (in Spanish)
 bg: '#d6eef6'
 titleColor: '#2b6f96'
 taglineColor: rgba(43,111,150,.62)

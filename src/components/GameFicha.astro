@@ -164,7 +164,7 @@ const showInspiration = Boolean(g.inspirationTitle && g.inspiration);
                     {award.image && <img src={award.image} alt="" />}
                     <span>
                       <strong>{award.title}</strong>
-                      {award.href && <em>{t.awardLink} →</em>}
+                      {award.href && <em>{award.linkLabel || t.awardLink} →</em>}
                     </span>
                   </div>
                 </Tag>
