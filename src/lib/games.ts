@@ -84,6 +84,7 @@ export function localizeGame(game: GameCard, locale: Lang): GameCard {
     awards: game.awards?.map((award) => ({
       ...award,
       title: award.titleEn ?? award.title,
+      linkLabel: award.linkLabelEn ?? award.linkLabel,
     })),
     imageCaption: game.imageCaptionEn ?? game.imageCaption,
     pitchTitle: game.pitchTitleEn ?? game.pitchTitle,

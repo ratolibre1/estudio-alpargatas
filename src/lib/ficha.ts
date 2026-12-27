@@ -38,6 +38,7 @@ export type FichaAward = {
   title: string;
   image?: string;
   href?: string;
+  linkLabel?: string;
 };
 
 export type FichaContent = {

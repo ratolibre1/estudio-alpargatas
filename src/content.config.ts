@@ -85,6 +85,8 @@ const games = defineCollection({
           titleEn: z.string().optional(),
           image: z.string().optional(),
           href: z.string().optional(),
+          linkLabel: z.string().optional(),
+          linkLabelEn: z.string().optional(),
         })
       )
       .optional(),

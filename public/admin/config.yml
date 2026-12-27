@@ -125,6 +125,8 @@ collections:
           - { label: Título, name: title, widget: string }
           - { label: Imagen, name: image, widget: image, required: false }
           - { label: Link, name: href, widget: string, required: false }
+          - { label: Texto del enlace, name: linkLabel, widget: string, required: false }
+          - { label: Texto del enlace (EN), name: linkLabelEn, widget: string, required: false }
       - { label: Color de fondo, name: bg, widget: string }
       - { label: Color del título, name: titleColor, widget: string }
       - { label: Color del tagline, name: taglineColor, widget: string }
